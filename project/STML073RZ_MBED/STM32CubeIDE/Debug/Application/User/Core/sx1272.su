@@ -1,0 +1,16 @@
+../Application/User/Core/sx1272.c:43:5:SX1272_ConfigString	96	static
+../Application/User/Core/sx1272.c:61:20:nss	16	static
+../Application/User/Core/sx1272.c:66:20:antsw	16	static
+../Application/User/Core/sx1272.c:71:6:SX1272_Write	32	static
+../Application/User/Core/sx1272.c:79:9:SX1272_Read	40	static
+../Application/User/Core/sx1272.c:89:13:write_fifo	32	static
+../Application/User/Core/sx1272.c:98:13:read_fifo	32	static
+../Application/User/Core/sx1272.c:108:13:radio_reset	32	static
+../Application/User/Core/sx1272.c:123:5:SX1272_SetConfig	40	static
+../Application/User/Core/sx1272.c:162:6:SX1272_GetConfig	80	static
+../Application/User/Core/sx1272.c:181:9:SX1272_Init	40	static
+../Application/User/Core/sx1272.c:203:6:SX1272_StartRx	8	static
+../Application/User/Core/sx1272.c:212:5:SX1272_Send	24	static
+../Application/User/Core/sx1272.c:234:5:SX1272_Receive	32	static
+../Application/User/Core/sx1272.c:255:9:SX1272_LastRssi	8	static
+../Application/User/Core/sx1272.c:256:9:SX1272_LastSnr	8	static

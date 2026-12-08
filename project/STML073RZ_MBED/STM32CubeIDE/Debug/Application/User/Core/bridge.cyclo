@@ -1,0 +1,9 @@
+../Application/User/Core/bridge.c:32:13:uart_send	1
+../Application/User/Core/bridge.c:37:13:send_text	1
+../Application/User/Core/bridge.c:42:13:send_cfg	1
+../Application/User/Core/bridge.c:53:13:cmd_set	12
+../Application/User/Core/bridge.c:78:13:handle_line	9
+../Application/User/Core/bridge.c:97:6:Bridge_Init	2
+../Application/User/Core/bridge.c:111:6:Bridge_Poll	10
+../Application/User/Core/bridge.c:147:6:HAL_UART_RxCpltCallback	4
+../Application/User/Core/bridge.c:157:6:HAL_UART_ErrorCallback	3
