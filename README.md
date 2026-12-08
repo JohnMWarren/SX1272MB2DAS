@@ -9,4 +9,4 @@ NucleoL073RZ+Mbed SX1272MB
 Просто скачай программу RADIO_MESSENGER.exe и отправляй сообщения с одной нуклео на другую по лора
 
 
-<img src="i1.JPG" width="400">
+<img src="i1.JPG" width="800">
